@@ -1,1 +1,1 @@
-Welcome to the php-database-class wiki!
+# Welcome to the PHPtricks ORM Wiki
